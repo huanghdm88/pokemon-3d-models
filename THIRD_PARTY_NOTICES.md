@@ -2,6 +2,10 @@
 
 本文件区分仓库代码许可、资源集合许可与单个模型保留的原作者许可。根目录的 MIT 许可不覆盖或替换第三方资源原有的条件。
 
+## Aura Seeker (M7) trading card images
+
+The 114 card fronts and the official booster pack artwork in `cards/M7/` remain subject to their respective rights holders’ terms. The repository's [MIT License](LICENSE) covers original project code and documentation. The [card archive manifest](cards/M7/manifest.json) records the image source and checksum for each file. Card fronts are preserved as obtained from the Japanese Pokémon TCG site or GD Games. The pack front is a PNG copy of the official product image.
+
 ## 宝可梦 GLB
 
 - 集合来源：[Pokemon-3D-api/assets](https://github.com/Pokemon-3D-api/assets)。

@@ -2,6 +2,8 @@
 
 Pokémon 3D assets collected from the `holo-pack-h5` project, including **243 deduplicated local GLB files** and **JavaScript source for 31 procedural models**. The GLB files total 132,034,068 bytes (about 125.9 MiB), preserving their original contents, embedded textures, rigs, animations, and author credits.
 
+Original project code and documentation are available under the [MIT License](LICENSE). Third-party models, card artwork, and other assets remain subject to the applicable terms listed in the [third-party notices](THIRD_PARTY_NOTICES.md).
+
 | Location | Contents |
 | --- | --- |
 | [`assets/garden/models/`](assets/garden/models/) | 37 GLB files currently used in the garden |
@@ -14,8 +16,13 @@ Pokémon 3D assets collected from the `holo-pack-h5` project, including **243 de
 | [`models-manifest.json`](models-manifest.json) | Paths, sizes, SHA-256 hashes, sources, and embedded metadata for every included GLB |
 | [`ATTRIBUTIONS.md`](ATTRIBUTIONS.md) | Author credits, sources, and license statements extracted from the models |
 | [`SHA256SUMS`](SHA256SUMS) | Integrity checksums for all 243 GLB files |
+| [`cards/M7/`](cards/M7/README.md) | Japanese Aura Seeker card images, booster pack front, and checklist |
 
 Duplicate GLB copies from release directories have been removed. `species.json` also contains remote URLs for assets that have not been downloaded; **a catalog entry does not mean that its model is included in this repository**. See `models-manifest.json` for the exact list of local GLB files.
+
+## Card Archive
+
+The [Aura Seeker (M7) card checklist](cards/M7/README.md) includes all 114 Japanese card fronts and the official booster pack cover. The [CSV](cards/M7/cards.csv) and [source manifest](cards/M7/manifest.json) record the printed numbers, names, rarities, and image sources.
 
 ## Pokémon Model Previews
 
